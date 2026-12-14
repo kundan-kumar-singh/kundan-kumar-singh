@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://kundan-kumar-singh.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=FF7A45&center=true&vCenter=true&width=560&lines=Backend+systems%2C+built+to+scale+and+last.;Tech+lead+%C2%B7+Go+on+AWS+%26+Kubernetes;1%2C500+customers+onboarded+in+6+months;60%25+fewer+PagerDuty+alerts;Design+%E2%86%92+code+%E2%86%92+production+%E2%86%92+on-call" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=FF7A45&center=true&vCenter=true&width=560&lines=Backend+systems%2C+built+to+scale+and+last.;Tech+lead+%C2%B7+Go+on+AWS+%26+Azure;1%2C500+customers+onboarded+in+6+months;60%25+fewer+PagerDuty+alerts;Design+%E2%86%92+code+%E2%86%92+production+%E2%86%92+on-call" alt="Typing intro" />
   </a>
 </p>
 
@@ -40,7 +40,7 @@ var Kundan = Engineer{
 	Location:   "Bengaluru, India",
 	Experience: "8+ years",
 	Team:       "leads 4-5 engineers",
-	Stack:      []string{"Go", "AWS", "Kubernetes", "Kinesis", "SQS/SNS", "Databricks"},
+	Stack:      []string{"Go", "AWS", "Azure", "Kubernetes", "Kinesis", "SQS/SNS", "Databricks"},
 	Domains:    []string{"Enterprise SaaS", "Fintech", "HR Tech"},
 	Education:  "MCA, NIT Warangal",
 }
@@ -51,7 +51,7 @@ func (e Engineer) Philosophy() string {
 }
 ```
 
-- 🔭 &nbsp;Tech lead at **Flexera**, guiding a team of **4–5 engineers** on Go services on AWS
+- 🔭 &nbsp;Tech lead at **Flexera**, guiding a team of **4–5 engineers** on distributed Go services on AWS and Azure
 - 🤖 &nbsp;Building with AI in the loop: **Claude Code** and **GitHub Copilot** every day
 - 🌱 &nbsp;Keen on **FinOps** and cloud-cost problems; keeping fundamentals sharp with [algorithms in Go](https://github.com/kundan-kumar-singh/codes)
 - 💬 &nbsp;Ask me about **Go, Kubernetes, distributed systems and system design**
@@ -62,7 +62,7 @@ func (e Engineer) Philosophy() string {
 <table>
   <tr>
     <td align="center" width="25%"><h3>1,500+</h3><sub>customers onboarded to the MSP platform I led, in 6 months</sub></td>
-    <td align="center" width="25%"><h3>−60%</h3><sub>PagerDuty alerts after I took over on-call health</sub></td>
+    <td align="center" width="25%"><h3>−60%</h3><sub>PagerDuty alerts, via CloudWatch monitoring and alert tuning</sub></td>
     <td align="center" width="25%"><h3>16+</h3><sub>engineers coordinated on a data-pipeline migration</sub></td>
     <td align="center" width="25%"><h3>30→85%</h3><sub>code coverage raised at NCR</sub></td>
   </tr>
@@ -71,8 +71,7 @@ func (e Engineer) Philosophy() string {
 ### `$ ls ./toolbox`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,cpp,python,c,bash&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=kubernetes,aws,azure,mongodb,redis,git&theme=dark" alt="Platforms and data" />
+  <img src="https://skillicons.dev/icons?i=go,cpp,aws,azure,kubernetes,mongodb,redis,git&perline=8&theme=dark" alt="Go, C++, AWS, Azure, Kubernetes, MongoDB, Redis, Git" />
 </p>
 
 <p align="center">
@@ -97,10 +96,11 @@ func (e Engineer) Philosophy() string {
 
 - Tech lead for a team of **4–5 engineers**
 - Led design and development of the **MSP feature**, onboarding **1,500 customers within 6 months**
-- Orchestrated a **data-pipeline migration** to a new version, coordinating **16–17 engineers**
-- Owned on-call health and cut **PagerDuty alerts by 60%**
-- Architects Go services on AWS: Kubernetes, Kinesis, SQS/SNS, Databricks
-- Writes customer-facing user guides and technical reports with Claude Code and GitHub Copilot
+- Orchestrated a **data-pipeline migration** to a new version, coordinating **16–17 engineers** with product and partner teams
+- Designed scalable, secure architectures on AWS and Azure: Go, Kubernetes, Kinesis, SQS/SNS, Databricks
+- Cut **PagerDuty alerts by 60%** through CloudWatch monitoring and alert tuning
+- Works directly with customers; writes user guides and technical reports
+- Uses Claude Code and GitHub Copilot daily, reviewing all output
 </details>
 
 <details>
@@ -108,14 +108,14 @@ func (e Engineer) Philosophy() string {
 <br/>
 
 - Promoted to **Project Owner within two months**
-- Raised code coverage **from 30% to 85%**
+- Raised unit-test coverage **from 30% to 85%**
 </details>
 
 <details>
 <summary><b>DBS Bank</b> · Analyst · <i>Nov 2019 — Jul 2021</i></summary>
 <br/>
 
-- Designed and maintained **Go APIs** for backend services
+- Designed and maintained **Go APIs** for scalable, robust banking backends
 - Earned the **Silver Titan Certification** in Cybersecurity of Applications
 </details>
 
@@ -123,7 +123,7 @@ func (e Engineer) Philosophy() string {
 <summary><b>Phenom People</b> · Product Development Engineer · <i>Jul 2018 — Nov 2019</i></summary>
 <br/>
 
-- Built full-stack web features used by **200+ customers**
+- Built full-stack features on a talent-engagement platform serving **200+ customers**
 - Onboarded **10–15 proof-of-concept customers a week**
 </details>
 
